@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-bluez"
+name = "corona-zbus-bluez"
 version = "0.2.0"
 description = "dbus bindings for org.bluez with zbus"
 repository = "https://github.com/pop-os/dbus-settings-bindings"

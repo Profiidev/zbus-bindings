@@ -6,21 +6,23 @@
 const fs = require("fs"),
   path = require("path");
 
+// keys are upstream's current [package] names
 const MAP = {
-  "cosmic-dbus-a11y": "corona-zbus-a11y",
+  "a11y-zbus": "corona-zbus-a11y",
   "accounts-zbus": "corona-zbus-accounts",
-  "bluez-zbus": "corona-zbus-bluez",
-  "cosmic-settings-daemon": "cosmic-settings-daemon", // not published, see release-plz.toml
+  "cosmic-bluez-zbus": "corona-zbus-bluez",
+  "cosmic-settings-daemon-zbus": "cosmic-settings-daemon", // not published, publish = false
   "cosmic-freedesktop-icons": "corona-freedesktop-icons",
-  geoclue2: "corona-zbus-geoclue2",
+  "geoclue2-zbus": "corona-zbus-geoclue2",
   "hostname1-zbus": "corona-zbus-hostname1",
-  locale1: "corona-zbus-locale1",
+  "locale1-zbus": "corona-zbus-locale1",
+  "cosmic-login1-zbus": "corona-zbus-login1",
   "mpris2-zbus": "corona-zbus-mpris2",
   "cosmic-dbus-networkmanager": "corona-zbus-networkmanager",
   "nm-secret-agent-manager": "corona-zbus-nm-secret-agent-manager",
-  "switcheroo-control": "corona-zbus-switcheroo-control",
-  "timedate-zbus": "corona-zbus-timedate",
-  upower_dbus: "corona-zbus-upower",
+  "switcheroo-control-zbus": "corona-zbus-switcheroo-control",
+  "timedate1-zbus": "corona-zbus-timedate",
+  "upower-zbus": "corona-zbus-upower",
 };
 
 // crates upstream added that nobody has mapped yet: named so they are obvious

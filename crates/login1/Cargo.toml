@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-login1"
+name = "corona-zbus-login1"
 version = "1.0.0"
 description = "A dbus client (using zbus) for logind"
 repository = "https://github.com/pop-os/dbus-settings-bindings"

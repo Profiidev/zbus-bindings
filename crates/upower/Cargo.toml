@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-upower"
+name = "corona-zbus-upower"
 version = "0.1.0"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
 description = "dbus bindings for org.freedesktop.UPower with zbus"
