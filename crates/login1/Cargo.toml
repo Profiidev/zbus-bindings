@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-login1"
+name = "corona-zbus-login1"
 version = "1.0.0"
 description = "A dbus client (using zbus) for logind"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
@@ -19,4 +19,4 @@ serde.workspace = true
 zbus.workspace = true
 
 [dev-dependencies]
-futures-lite = "2.5.0"
+futures-lite = "2.6"

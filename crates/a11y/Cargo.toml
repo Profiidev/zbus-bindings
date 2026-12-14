@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-a11y"
+name = "corona-zbus-a11y"
 version = "0.1.0"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
 description = "dbus bindings for org.a11y with zbus"

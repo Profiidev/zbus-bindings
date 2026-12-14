@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-switcheroo-control"
+name = "corona-zbus-switcheroo-control"
 version = "0.1.0"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
 description = "dbus bindings for net.hadess.SwitcherooControl with zbus"

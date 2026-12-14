@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-geoclue2"
+name = "corona-zbus-geoclue2"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
 description = "zbus-based bindings for org.freedesktop.GeoClue2 with zbus"
 version = "0.1.0"

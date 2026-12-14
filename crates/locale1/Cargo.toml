@@ -1,5 +1,5 @@
 [package]
-name = "corona-zbus-unmapped-locale1"
+name = "corona-zbus-locale1"
 version = "0.1.0"
 repository = "https://github.com/pop-os/dbus-settings-bindings"
 description = "dbus bindings for org.freedesktop.locale1 with zbus"
