@@ -1,3 +1,5 @@
+// upstream no longer reads these; keep them to ease future upstream merges
+#[allow(dead_code)]
 #[derive(Debug)]
 pub struct Directory<'a> {
     pub name: &'a str,
@@ -9,6 +11,7 @@ pub struct Directory<'a> {
     pub threshold: i16,
 }
 
+#[allow(dead_code)]
 impl Directory<'_> {
     pub fn directory_size_distance(&self, size: i16, scale: i16) -> i16 {
         match self.type_ {
@@ -17,15 +20,13 @@ impl Directory<'_> {
             DirectoryType::Scalable => {
                 let scaled_requested_size = size * scale;
                 let min_scaled_size = self.minsize * self.scale;
+                let max_scaled_size = self.maxsize * self.scale;
                 if scaled_requested_size < min_scaled_size {
                     min_scaled_size - scaled_requested_size
+                } else if scaled_requested_size > max_scaled_size {
+                    scaled_requested_size - max_scaled_size
                 } else {
-                    let max_scaled_size = self.maxsize * self.scale;
-                    if scaled_requested_size < max_scaled_size {
-                        max_scaled_size - scaled_requested_size
-                    } else {
-                        0
-                    }
+                    0
                 }
             }
 
