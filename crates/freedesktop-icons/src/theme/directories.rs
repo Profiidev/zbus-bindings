@@ -1,3 +1,5 @@
+// upstream no longer reads these; keep them to ease future upstream merges
+#[allow(dead_code)]
 #[derive(Debug)]
 pub struct Directory<'a> {
     pub name: &'a str,
@@ -9,6 +11,7 @@ pub struct Directory<'a> {
     pub threshold: i16,
 }
 
+#[allow(dead_code)]
 impl Directory<'_> {
     pub fn directory_size_distance(&self, size: i16, scale: i16) -> i16 {
         match self.type_ {
